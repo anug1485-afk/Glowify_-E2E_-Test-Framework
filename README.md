@@ -18,8 +18,11 @@ This project is an End-to-End Automation Testing framework for the Glowify Cosme
 
  Test Scenario
 - Login functionality (Valid & Invalid)
+- 
+🔹 How to Run:
 
- How to Run
-```bash
-python -m pytest --html=reports/report.html --self-contained-html
- Author: Gomathi
+Install dependencies: pip install selenium pytest pytest-html webdriver-manager
+
+Run test: python -m pytest register_login_test.py --html=report.html
+
+🔹 Author: Gomathi
